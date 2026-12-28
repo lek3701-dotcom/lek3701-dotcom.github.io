@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F2E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17181A" media="(prefers-color-scheme: dark)">
+<title>차곡차곡한자_은경샘 · 무료 한자 학습관</title>
+<meta name="description" content="차곡차곡한자_은경샘의 무료 한자 학습관. 한국어문회 8급부터 3급까지 총 1,817자! 가입도 설치도 없이 바로 열리는 획순·낱말·퀴즈 연습장.">
+<meta property="og:title" content="차곡차곡한자_은경샘 · 무료 한자 학습관">
+<meta property="og:description" content="8급~3급 1,817자 무료 한자 학습 앱. 획순 따라쓰기부터 낱말·문장 퀴즈까지.">
+<style>
+/* 차곡차곡한자_은경샘 — 한지 서당 연습장과 인주 도장 (앱들과 같은 색 계열, 외부 의존성 없음) */
+:root {
+  --bg: #F7F2E8;
+  --surface: #FFFDF8;
+  --surface-2: #EFE7D6;
+  --ink: #1F2421;
+  --muted: #6A655C;
+  --line: #E0D6C3;
+  --seal: #C94A38;
+  --seal-soft: rgba(201, 74, 56, 0.12);
+  --jade: #2E6F5E;
+  --jade-soft: rgba(46, 111, 94, 0.12);
+  --gold: #B5852A;
+  --gold-soft: rgba(181, 133, 42, 0.14);
+  --shadow: 0 1px 0 rgba(31, 36, 33, 0.04), 0 6px 18px rgba(31, 36, 33, 0.07);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17181A;
+    --surface: #212326;
+    --surface-2: #2B2E33;
+    --ink: #F2EFE9;
+    --muted: #A39E93;
+    --line: #34373D;
+    --seal: #E56856;
+    --seal-soft: rgba(229, 104, 86, 0.18);
+    --jade: #55A68F;
+    --jade-soft: rgba(85, 166, 143, 0.18);
+    --gold: #D4A446;
+    --gold-soft: rgba(212, 164, 70, 0.18);
+    --shadow: 0 1px 0 rgba(0, 0, 0, 0.25), 0 8px 20px rgba(0, 0, 0, 0.32);
+  }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.55;
+  min-height: 100%;
+}
+body {
+  background-image:
+    radial-gradient(circle at 12% 6%, var(--seal-soft), transparent 42%),
+    radial-gradient(circle at 92% 98%, var(--jade-soft), transparent 46%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 28px 18px calc(36px + env(safe-area-inset-bottom));
+}
+.hero {
+  text-align: center;
+  padding: 10px 4px 22px;
+}
+.seal-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px; height: 58px;
+  border-radius: 14px;
+  background: var(--seal);
+  color: #FFF8F0;
+  font-family: "Batang", "BatangChe", "Noto Serif KR", "Nanum Myeongjo", serif;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 4px 12px rgba(201, 74, 56, 0.28), inset 0 0 0 2px rgba(255, 248, 240, 0.35);
+  transform: rotate(-3deg);
+}
+.eyebrow {
+  margin: 16px 0 4px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--seal);
+}
+h1 {
+  margin: 0;
+  font-family: "Hahmlet", "Batang", "Noto Serif KR", "Nanum Myeongjo", serif;
+  font-size: clamp(26px, 7vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+.lead {
+  margin: 12px auto 0;
+  max-width: 34em;
+  font-size: 15px;
+  color: var(--muted);
+  word-break: keep-all;
+}
+.cards {
+  display: grid;
+  gap: 12px;
+  margin: 6px 0 0;
+}
+.card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  min-height: 44px;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.card:active { transform: scale(0.985); }
+.card:focus-visible { outline: 3px solid var(--seal); outline-offset: 2px; }
+@media (hover: hover) {
+  .card:hover { border-color: var(--ink); }
+}
+.badge {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 64px; height: 64px;
+  border-radius: 14px;
+  color: #FFFDF8;
+  line-height: 1.1;
+  text-align: center;
+}
+.badge .num {
+  font-family: "Hahmlet", "Batang", "Noto Serif KR", serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.badge .unit {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  opacity: 0.92;
+}
+.badge.lv8 { background: var(--seal); }
+.badge.lv7-2 { background: var(--jade); }
+.badge.lv7 { background: var(--gold); }
+.badge.lv6-2 { background: #4A5D7A; }
+.badge.lv6 { background: #6D4C6D; }
+.badge.lv5-2 { background: #3D6B5E; }
+.badge.lv5 { background: #8C4A32; }
+.badge.lv4-2 { background: #2B4C7E; }
+.badge.lv4 { background: #5B3A6B; }
+.badge.lv3-2 { background: #1F5E5B; }
+.badge.lv3 { background: #6E2E3A; }
+.badge.lv7-2 .num, .badge.lv6-2 .num, .badge.lv5-2 .num, .badge.lv4-2 .num, .badge.lv3-2 .num { font-size: 18px; }
+.card-body { flex: 1 1 auto; min-width: 0; }
+.card-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+.card-title small {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.meta {
+  display: inline-block;
+  margin: 6px 0 0;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.lv8-tone .meta { color: var(--seal); background: var(--seal-soft); }
+.lv7-2-tone .meta { color: var(--jade); background: var(--jade-soft); }
+.lv7-tone .meta { color: var(--gold); background: var(--gold-soft); }
+.lv6-2-tone .meta { color: #4A5D7A; background: rgba(74, 93, 122, 0.12); }
+.lv6-tone .meta { color: #6D4C6D; background: rgba(109, 76, 109, 0.12); }
+.lv5-2-tone .meta { color: #3D6B5E; background: rgba(61, 107, 94, 0.12); }
+.lv5-tone .meta { color: #8C4A32; background: rgba(140, 74, 50, 0.12); }
+.lv4-2-tone .meta { color: #2B4C7E; background: rgba(43, 76, 126, 0.12); }
+.lv4-tone .meta { color: #5B3A6B; background: rgba(91, 58, 107, 0.12); }
+.lv3-2-tone .meta { color: #1F5E5B; background: rgba(31, 94, 91, 0.12); }
+.lv3-tone .meta { color: #6E2E3A; background: rgba(110, 46, 58, 0.12); }
+.desc {
+  display: block;
+  margin: 7px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+  word-break: keep-all;
+}
+.go {
+  flex: 0 0 auto;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px; height: 34px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+.how {
+  margin-top: 22px;
+  padding: 16px 18px;
+  background: var(--surface-2);
+  border-radius: 18px;
+}
+.how h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.how ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  word-break: keep-all;
+}
+.how li { display: flex; gap: 8px; align-items: baseline; }
+.how li b { color: var(--ink); font-weight: 700; }
+.how .dot { color: var(--seal); font-weight: 700; }
+footer {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1.5px solid var(--line);
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+.insta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.insta:active { transform: scale(0.98); }
+.insta svg { width: 18px; height: 18px; flex: 0 0 auto; color: var(--seal); }
+.credit {
+  margin: 14px 0 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  opacity: 0.9;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .insta { transition: none; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="seal-mark" aria-hidden="true">字</div>
+    <p class="eyebrow">@차곡차곡한자_은경샘</p>
+    <h1>차곡차곡 한자 학습관</h1>
+    <p class="lead">8급부터 3급까지 총 1,817자, 하루 두세 글자씩 차곡차곡.<br>가입도 설치도 없이 누르면 바로 열리는 무료 한자 연습장입니다.</p>
+  </header>
+
+  <nav class="cards" aria-label="급수별 한자 학습 앱">
+    <a class="card lv8-tone" href="../8/">
+      <span class="badge lv8" aria-hidden="true"><span class="num">8</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">8급 한자 <small>한국어문회 8급 50자</small></span>
+        <span class="meta">50자 · 매일 2자 · 25일 완성</span>
+        <span class="desc">한자마다 뜻을 풀어 주는 힌트와 한국식 획순으로 따라 쓰고, 낱말과 복습 퀴즈로 다져요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv7-2-tone" href="../7-2/">
+      <span class="badge lv7-2" aria-hidden="true"><span class="num">준7</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">준7급 한자 <small>신출 50자</small></span>
+        <span class="meta">50자 · 매일 2자 · 25일 완성</span>
+        <span class="desc">8급에 이어 새로 배우는 준7급 한자 50자. 획순 보기와 익힘 도장으로 하루 두 글자씩 굳혀요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv7-tone" href="../7/">
+      <span class="badge lv7" aria-hidden="true"><span class="num">7</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">7급 한자 <small>신출 50자</small></span>
+        <span class="meta">50자 · 매일 2자 · 25일 완성</span>
+        <span class="desc">준7급 다음 단계의 7급 한자 50자. 50자 표로 훑고, 복습 퀴즈로 점수를 매겨 실력을 확인해요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv6-2-tone" href="../6-2/">
+      <span class="badge lv6-2" aria-hidden="true"><span class="num">준6</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">준6급 한자 <small>6급Ⅱ · 신출 75자</small></span>
+        <span class="meta">75자 · 매일 3자 · 25일 완성</span>
+        <span class="desc">7급 다음 단계의 준6급 신출 75자. 하루 세 글자씩 획순과 낱말 150개·문장 퀴즈로 다져요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv6-tone" href="../6/">
+      <span class="badge lv6" aria-hidden="true"><span class="num">6</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">6급 한자 <small>신출 75자 (누적 300자)</small></span>
+        <span class="meta">75자 · 매일 2자 + 5일마다 복습 · 45일 완성</span>
+        <span class="desc">6급 신출 75자. 하루 두 글자씩 5일 배우고 6일째 복습하며 낱말 150개와 문장 퀴즈로 탄탄히 다져요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv5-2-tone" href="../5-2/">
+      <span class="badge lv5-2" aria-hidden="true"><span class="num">준5</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">준5급 한자 <small>5급Ⅱ · 신출 100자 (누적 400자)</small></span>
+        <span class="meta">100자 · 매일 2자 + 5일마다 복습 · 60일 완성</span>
+        <span class="desc">준5급 신출 100자. 하루 두 글자씩 5일 배우고 6일째 복습하며 낱말 200개와 문장 퀴즈로 두 달 완성해요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv5-tone" href="../5/">
+      <span class="badge lv5" aria-hidden="true"><span class="num">5</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">5급 한자 <small>신출 100자 (누적 500자)</small></span>
+        <span class="meta">100자 · 매일 2자 + 5일마다 복습 · 60일 완성</span>
+        <span class="desc">5급 신출 100자. 하루 두 글자씩 5일 배우고 6일째 복습하며 낱말 200개와 문장 퀴즈로 500자까지 완성해요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv4-2-tone" href="../4-2/">
+      <span class="badge lv4-2" aria-hidden="true"><span class="num">준4</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">준4급 한자 <small>4급Ⅱ · 신출 250자 (누적 750자)</small></span>
+        <span class="meta">250자 · 매일 2자 + 5일마다 복습 · 150일 완성</span>
+        <span class="desc">준4급 신출 250자. 하루 두 글자씩 5일 배우고 6일째 복습하며 낱말 500개와 문장 퀴즈로 750자까지 다져요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv4-tone" href="../4/">
+      <span class="badge lv4" aria-hidden="true"><span class="num">4</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">4급 한자 <small>신출 250자 (누적 1,000자)</small></span>
+        <span class="meta">250자 · 매일 2자 + 5일마다 복습 · 150일 완성</span>
+        <span class="desc">4급 신출 250자. 하루 두 글자씩 5일 배우고 6일째 복습하며 낱말 500개와 문장 퀴즈로 1,000자를 완성해요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv3-2-tone" href="../3-2/">
+      <span class="badge lv3-2" aria-hidden="true"><span class="num">준3</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">준3급 한자 <small>3급Ⅱ · 신출 500자 (누적 1,500자)</small></span>
+        <span class="meta">500자 · 매일 2자 + 5일마다 복습 · 300일 완성</span>
+        <span class="desc">준3급 신출 500자. 하루 두 글자씩 5일 배우고 6일째 복습하며 낱말 1,000개와 문장 퀴즈로 1,500자를 완성해요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <a class="card lv3-tone" href="../3/">
+      <span class="badge lv3" aria-hidden="true"><span class="num">3</span><span class="unit">급</span></span>
+      <span class="card-body">
+        <span class="card-title">3급 한자 <small>신출 317자 (누적 1,817자)</small></span>
+        <span class="meta">317자 · 매일 2자 + 5일마다 복습 · 190일 완성</span>
+        <span class="desc">3급 신출 317자. 하루 두 글자씩 5일 배우고 6일째 복습하며 낱말 634개와 문장 퀴즈로 1,817자를 완성해요.</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+  </nav>
+
+  <section class="how" aria-label="학습 방법">
+    <h2>이렇게 써요</h2>
+    <ol>
+      <li><span class="dot">·</span><span><b>오늘의 2자</b> — 뜻과 낱말을 보고, 획순을 따라 쓰며 익혀요.</span></li>
+      <li><span class="dot">·</span><span><b>50자 표</b> — 배운 글자를 한눈에 모아 보고, 익힌 글자에 도장을 찍어요.</span></li>
+      <li><span class="dot">·</span><span><b>복습 퀴즈</b> — 한자 훈·음, 어휘 읽기, 문장 속 한자로 5일 단위 복습. 최고 점수는 폰에 차곡차곡 남아요.</span></li>
+    </ol>
+  </section>
+
+  <footer>
+    <a class="insta" href="https://www.instagram.com/yinjing3701/" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/>
+        <circle cx="12" cy="12" r="4.2"/>
+        <circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span>인스타그램 @차곡차곡한자_은경샘</span>
+    </a>
+    <p class="credit">획순 데이터: AnimCJK (Arphic Public License)</p>
+  </footer>
+</main>
+</body>
+</html>
