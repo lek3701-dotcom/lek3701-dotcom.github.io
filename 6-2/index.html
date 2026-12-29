@@ -498,6 +498,33 @@ header {
   cursor: pointer;
 }
 .hidden { display: none !important; }
+
+/* 수강생 전용 안내 */
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 10px 13px;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-left: 4px solid var(--seal);
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--ink);
+  word-break: keep-all;
+  text-align: left;
+}
+.notice svg {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  margin-top: 2px;
+  color: var(--seal);
+}
+.notice + .foot { margin-top: 10px; }
 </style>
 </head>
 <body>
@@ -535,6 +562,11 @@ header {
     <div class="quiz-mode-row" id="quizModes"></div>
     <div class="quiz-box" id="quizBox"></div>
   </section>
+
+  <div class="notice" role="note">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="11" width="15" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>
+    <span>본 학습 앱은 차곡차곡한자 은경샘 수강생 전용 자료입니다. 링크 재전송 및 무단 공유·유출을 금합니다.</span>
+  </div>
 </div>
 
 <script>

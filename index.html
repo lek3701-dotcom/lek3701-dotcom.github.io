@@ -280,6 +280,32 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .card, .insta { transition: none; }
 }
+
+/* 수강생 전용 안내 */
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 0 0 16px;
+  padding: 11px 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-left: 4px solid var(--seal);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--ink);
+  word-break: keep-all;
+}
+.notice svg {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  color: var(--seal);
+}
 </style>
 </head>
 <body>
@@ -290,6 +316,11 @@ footer {
     <h1>차곡차곡 한자 학습관</h1>
     <p class="lead">한국어문회 8급 50자, 하루 두 글자씩 차곡차곡.<br>가입도 설치도 없이 누르면 바로 열리는 한자 학습 앱입니다.</p>
   </header>
+
+  <p class="notice" role="note">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="11" width="15" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>
+    <span>본 학습 앱은 차곡차곡한자 은경샘 수강생 전용 자료입니다. 링크 재전송 및 무단 공유·유출을 금합니다.</span>
+  </p>
 
   <nav class="cards" aria-label="급수별 한자 학습 앱">
     <a class="card lv8-tone" href="./8/">
