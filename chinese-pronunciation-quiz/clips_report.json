@@ -1,0 +1,691 @@
+{
+ "sleep": {
+  "src": "tone-video-1/audio/zh_shuijiao_a.mp3",
+  "trim": [
+   0.0,
+   0.58
+  ],
+  "note": "Sulafat · tone-video-1 睡觉 shuìjiào 4+4",
+  "dur": 0.58,
+  "slow_dur": 0.759,
+  "f0": "300->206 mn 159 mx 302",
+  "bytes": 7880,
+  "bytes_slow": 10075
+ },
+ "dumpling": {
+  "src": "tone-video-1/audio/zh_shuijiao2.mp3",
+  "trim": [
+   0.03,
+   0.76
+  ],
+  "note": "Sulafat · tone-video-1 水饺 shuǐjiǎo 2+3",
+  "dur": 0.73,
+  "slow_dur": 0.955,
+  "f0": "185->170 mn 129 mx 333",
+  "bytes": 9448,
+  "bytes_slow": 12269
+ },
+ "buy": {
+  "src": "buy-sell-quiz-2/audio/zh_takes/mai3_7.mp3",
+  "trim": [
+   0.0,
+   0.56
+  ],
+  "note": "Sulafat · buy-sell-quiz-2 买 mǎi 3성",
+  "dur": 0.56,
+  "slow_dur": 0.733,
+  "f0": "200->224 mn 154 mx 229",
+  "bytes": 7567,
+  "bytes_slow": 9761
+ },
+ "sell": {
+  "src": "buy-sell-quiz-2/audio/zh_takes/mai4_10.mp3",
+  "trim": [
+   0.0,
+   0.6
+  ],
+  "note": "Sulafat · buy-sell-quiz-2 卖 mài 4성",
+  "dur": 0.6,
+  "slow_dur": 0.783,
+  "f0": "235->152 mn 151 mx 281",
+  "bytes": 7880,
+  "bytes_slow": 10075
+ },
+ "wantbuy": {
+  "src": "buy-sell-quiz-2/audio/zh_takes/woxiangmai_2.mp3",
+  "trim": [
+   0.015,
+   1.14
+  ],
+  "note": "Sulafat · buy-sell-quiz-2 我想买 wǒ xiǎng mǎi",
+  "dur": 1.125,
+  "slow_dur": 1.478,
+  "f0": "188->194 mn 138 mx 273",
+  "bytes": 14463,
+  "bytes_slow": 18538
+ },
+ "issell": {
+  "src": "buy-sell-quiz-2/audio/zh_takes/zhege_mai_ma_comma_4.mp3",
+  "trim": [
+   0.0,
+   1.405
+  ],
+  "note": "Sulafat · buy-sell-quiz-2 这个卖吗 zhège mài ma",
+  "dur": 1.405,
+  "slow_dur": 1.863,
+  "f0": "291->210 mn 153 mx 306",
+  "bytes": 17598,
+  "bytes_slow": 23240
+ },
+ "mom": {
+  "src": "chinese-pronunciation-quiz/takes/ma1/ma1_p3.mp3",
+  "trim": [
+   0.007,
+   0.588
+  ],
+  "note": "Sulafat NEW 妈 mā (250→236 Hz flat)",
+  "dur": 0.581,
+  "slow_dur": 0.756,
+  "f0": "255->236 mn 234 mx 264",
+  "bytes": 7880,
+  "bytes_slow": 9761
+ },
+ "horse": {
+  "src": "chinese-pronunciation-quiz/takes/ma3/ma3_7.mp3",
+  "trim": [
+   0.0,
+   0.64
+  ],
+  "note": "Sulafat NEW 马 mǎ (200→150→258 Hz dip-rise)",
+  "dur": 0.64,
+  "slow_dur": 0.836,
+  "f0": "193->282 mn 147 mx 284",
+  "bytes": 8507,
+  "bytes_slow": 10702
+ },
+ "bo": {
+  "src": "asp-video/audio_slow/takes/bo_4.mp3",
+  "trim": [
+   0.0,
+   0.593
+  ],
+  "note": "Sulafat · asp-video 波 bō 무기음",
+  "dur": 0.593,
+  "slow_dur": 0.767,
+  "f0": "234->254 mn 230 mx 255",
+  "bytes": 7880,
+  "bytes_slow": 10075
+ },
+ "po": {
+  "src": "asp-video/audio_slow/raw_po_Sulafat.mp3",
+  "trim": [
+   0.156,
+   0.872
+  ],
+  "note": "Sulafat · asp-video 坡 pō 유기음",
+  "dur": 0.716,
+  "slow_dur": 0.942,
+  "f0": "453->242 mn 232 mx 453",
+  "bytes": 9448,
+  "bytes_slow": 12269
+ },
+ "da": {
+  "src": "asp-video/audio_slow/takes/da_1.mp3",
+  "trim": [
+   0.0,
+   0.55
+  ],
+  "note": "Sulafat · asp-video 搭 dā 무기음",
+  "dur": 0.55,
+  "slow_dur": 0.716,
+  "f0": "231->230 mn 198 mx 240",
+  "bytes": 7567,
+  "bytes_slow": 9448
+ },
+ "ta": {
+  "src": "asp-video/audio_slow/takes/ta_1.mp3",
+  "trim": [
+   0.0,
+   0.51
+  ],
+  "note": "Sulafat · asp-video 他 tā 유기음",
+  "dur": 0.51,
+  "slow_dur": 0.659,
+  "f0": "250->232 mn 219 mx 257",
+  "bytes": 6940,
+  "bytes_slow": 8821
+ },
+ "ge": {
+  "src": "asp-video/audio_slow/takes/ge_4.mp3",
+  "trim": [
+   0.0,
+   0.41
+  ],
+  "note": "Sulafat · asp-video 哥 gē 무기음",
+  "dur": 0.41,
+  "slow_dur": 0.53,
+  "f0": "221->257 mn 220 mx 262",
+  "bytes": 5686,
+  "bytes_slow": 7253
+ },
+ "ke": {
+  "src": "asp-video/audio_slow/takes/ke_1.mp3",
+  "trim": [
+   0.081,
+   0.625
+  ],
+  "note": "Sulafat · asp-video 科 kē 유기음",
+  "dur": 0.544,
+  "slow_dur": 0.703,
+  "f0": "258->242 mn 236 mx 449",
+  "bytes": 7253,
+  "bytes_slow": 9134
+ },
+ "baba": {
+  "src": "asp-video/audio_slow/takes/baba_3.mp3",
+  "trim": [
+   0.0,
+   0.492
+  ],
+  "note": "Sulafat · asp-video 爸爸 bàba 무기음",
+  "dur": 0.492,
+  "slow_dur": 0.646,
+  "f0": "276->171 mn 154 mx 281",
+  "bytes": 6626,
+  "bytes_slow": 8507
+ },
+ "pa": {
+  "src": "asp-video/audio_slow/takes/pa_4.mp3",
+  "trim": [
+   0.0,
+   0.38
+  ],
+  "note": "Sulafat · asp-video 怕 pà 유기음",
+  "dur": 0.38,
+  "slow_dur": 0.486,
+  "f0": "329->186 mn 180 mx 333",
+  "bytes": 5373,
+  "bytes_slow": 6626
+ },
+ "zhi": {
+  "src": "retro-video-2/audio/takes/zhi1_2.mp3",
+  "trim": [
+   0.2,
+   0.56
+  ],
+  "note": "Sulafat · retro-video-2 知 zhī",
+  "dur": 0.36,
+  "slow_dur": 0.461,
+  "f0": "240->244 mn 235 mx 247",
+  "bytes": 5059,
+  "bytes_slow": 6313
+ },
+ "zi": {
+  "src": "retro-video-2/audio/takes/zi_1.mp3",
+  "trim": [
+   0.0,
+   0.47
+  ],
+  "note": "Sulafat · retro-video-2 资 zī",
+  "dur": 0.47,
+  "slow_dur": 0.609,
+  "f0": "235->227 mn 224 mx 259",
+  "bytes": 6313,
+  "bytes_slow": 8194
+ },
+ "chi": {
+  "src": "retro-video-2/audio/takes/chi1_3.mp3",
+  "trim": [
+   0.07,
+   0.6
+  ],
+  "note": "Sulafat · retro-video-2 吃 chī",
+  "dur": 0.53,
+  "slow_dur": 0.696,
+  "f0": "262->250 mn 241 mx 273",
+  "bytes": 7253,
+  "bytes_slow": 9134
+ },
+ "ci": {
+  "src": "retro-video-2/audio/takes/ci_7.mp3",
+  "trim": [
+   0.2,
+   0.69
+  ],
+  "note": "Sulafat · retro-video-2 雌 cí (pinyin-text take)",
+  "dur": 0.49,
+  "slow_dur": 0.645,
+  "f0": "227->331 mn 195 mx 333",
+  "bytes": 6626,
+  "bytes_slow": 8507
+ },
+ "shi1": {
+  "src": "retro-video-2/audio/takes/shi1_4.mp3",
+  "trim": [
+   0.0,
+   0.56
+  ],
+  "note": "Sulafat · retro-video-2 诗 shī",
+  "dur": 0.56,
+  "slow_dur": 0.733,
+  "f0": "449->245 mn 224 mx 449",
+  "bytes": 7567,
+  "bytes_slow": 9761
+ },
+ "si1": {
+  "src": "retro-video-2/audio/takes/si1_1.mp3",
+  "trim": [
+   0.07,
+   0.6
+  ],
+  "note": "Sulafat · retro-video-2 思 sī",
+  "dur": 0.53,
+  "slow_dur": 0.69,
+  "f0": "314->264 mn 262 mx 432",
+  "bytes": 7253,
+  "bytes_slow": 9134
+ },
+ "shi2": {
+  "src": "retro-video-2/audio/takes/shi_2.mp3",
+  "trim": [
+   0.0,
+   0.57
+  ],
+  "note": "Sulafat · retro-video-2 十 shí",
+  "dur": 0.57,
+  "slow_dur": 0.745,
+  "f0": "211->270 mn 183 mx 284",
+  "bytes": 7567,
+  "bytes_slow": 9761
+ },
+ "si4": {
+  "src": "retro-video-2/audio/takes/si_4.mp3",
+  "trim": [
+   0.13,
+   0.61
+  ],
+  "note": "Sulafat · retro-video-2 四 sì",
+  "dur": 0.48,
+  "slow_dur": 0.62,
+  "f0": "338->390 mn 152 mx 407",
+  "bytes": 6626,
+  "bytes_slow": 8194
+ },
+ "shisi": {
+  "src": "retro-video-2/audio/takes/shisi_2.mp3",
+  "trim": [
+   0.0,
+   0.91
+  ],
+  "note": "Sulafat · retro-video-2 十四 shí sì",
+  "dur": 0.91,
+  "slow_dur": 1.191,
+  "f0": "198->331 mn 171 mx 350",
+  "bytes": 11642,
+  "bytes_slow": 15090
+ },
+ "sishi": {
+  "src": "retro-video-2/audio/takes/sishi_3.mp3",
+  "trim": [
+   0.0,
+   0.85
+  ],
+  "note": "Sulafat · retro-video-2 四十 sì shí",
+  "dur": 0.85,
+  "slow_dur": 1.115,
+  "f0": "302->211 mn 162 mx 304",
+  "bytes": 11015,
+  "bytes_slow": 14150
+ },
+ "lu": {
+  "src": "u-umlaut-video-3/audio/zh_takes/lu_7.mp3",
+  "trim": [
+   0.23,
+   0.585
+  ],
+  "note": "Sulafat · u-umlaut-video-3 路 lù [u]",
+  "dur": 0.355,
+  "slow_dur": 0.465,
+  "f0": "264->144 mn 132 mx 308",
+  "bytes": 5059,
+  "bytes_slow": 6313
+ },
+ "lv": {
+  "src": "u-umlaut-video-3/audio/zh_takes/lv_3.mp3",
+  "trim": [
+   0.0,
+   0.43
+  ],
+  "note": "Sulafat · u-umlaut-video-3 绿 lǜ [y]",
+  "dur": 0.43,
+  "slow_dur": 0.554,
+  "f0": "253->140 mn 138 mx 310",
+  "bytes": 5999,
+  "bytes_slow": 7567
+ },
+ "wu": {
+  "src": "u-umlaut-video-3/audio/zh_takes/wu_2.mp3",
+  "trim": [
+   0.0,
+   0.525
+  ],
+  "note": "Sulafat · u-umlaut-video-3 乌 wū [u]",
+  "dur": 0.525,
+  "slow_dur": 0.689,
+  "f0": "224->229 mn 214 mx 231",
+  "bytes": 7253,
+  "bytes_slow": 9134
+ },
+ "yu": {
+  "src": "u-umlaut-video-3/audio/zh_takes/yu_5.mp3",
+  "trim": [
+   0.0,
+   0.455
+  ],
+  "note": "Sulafat · u-umlaut-video-3 鱼 yú [y]",
+  "dur": 0.455,
+  "slow_dur": 0.593,
+  "f0": "183->259 mn 178 mx 267",
+  "bytes": 6313,
+  "bytes_slow": 7880
+ },
+ "bu": {
+  "src": "u-umlaut-video-3/audio/zh_takes/bu_10.mp3",
+  "trim": [
+   0.205,
+   0.655
+  ],
+  "note": "Sulafat · u-umlaut-video-3 不 bù [u]",
+  "dur": 0.45,
+  "slow_dur": 0.579,
+  "f0": "345->156 mn 148 mx 453",
+  "bytes": 6313,
+  "bytes_slow": 7880
+ },
+ "qu": {
+  "src": "u-umlaut-video-3/audio/zh_takes/qu_7.mp3",
+  "trim": [
+   0.065,
+   0.545
+  ],
+  "note": "Sulafat · u-umlaut-video-3 去 qù [y]",
+  "dur": 0.48,
+  "slow_dur": 0.617,
+  "f0": "289->234 mn 178 mx 296",
+  "bytes": 6626,
+  "bytes_slow": 8194
+ },
+ "wu3": {
+  "src": "chinese-pronunciation-quiz/takes/wu3/wu3_5.mp3",
+  "trim": [
+   0.117,
+   0.708
+  ],
+  "note": "Sulafat NEW 五 wǔ [u] (204→156→268 Hz)",
+  "dur": 0.591,
+  "slow_dur": 0.787,
+  "f0": "210->268 mn 155 mx 271",
+  "bytes": 7880,
+  "bytes_slow": 10388
+ },
+ "yu3": {
+  "src": "chinese-pronunciation-quiz/takes/yu3/yu3_p1.mp3",
+  "trim": [
+   0.0,
+   0.7
+  ],
+  "note": "Sulafat NEW 雨 yǔ [y] (195→133→207 Hz, F2~2200, ASR 雨)",
+  "dur": 0.7,
+  "slow_dur": 0.913,
+  "f0": "212->208 mn 132 mx 219",
+  "bytes": 9134,
+  "bytes_slow": 11642
+ },
+ "ji": {
+  "src": "jqx-video-5/audio/zh_takes/ji_1.mp3",
+  "trim": [
+   0.0,
+   0.615
+  ],
+  "note": "Sulafat · jqx-video-5 鸡 jī",
+  "dur": 0.615,
+  "slow_dur": 0.808,
+  "f0": "257->268 mn 255 mx 270",
+  "bytes": 8194,
+  "bytes_slow": 10388
+ },
+ "qi": {
+  "src": "jqx-video-5/audio/zh_takes/qi_8.mp3",
+  "trim": [
+   0.0,
+   0.64
+  ],
+  "note": "Sulafat · jqx-video-5 七 qī",
+  "dur": 0.64,
+  "slow_dur": 0.839,
+  "f0": "314->287 mn 267 mx 316",
+  "bytes": 8507,
+  "bytes_slow": 11015
+ },
+ "xi": {
+  "src": "jqx-video-5/audio/zh_takes/xi_4.mp3",
+  "trim": [
+   0.0,
+   0.65
+  ],
+  "note": "Sulafat · jqx-video-5 西 xī",
+  "dur": 0.65,
+  "slow_dur": 0.844,
+  "f0": "244->242 mn 235 mx 253",
+  "bytes": 8507,
+  "bytes_slow": 11015
+ },
+ "jia": {
+  "src": "jqx-video-5/audio/zh_takes/jia_1.mp3",
+  "trim": [
+   0.0,
+   0.365
+  ],
+  "note": "Sulafat · jqx-video-5 家 jiā",
+  "dur": 0.365,
+  "slow_dur": 0.471,
+  "f0": "253->241 mn 238 mx 267",
+  "bytes": 5059,
+  "bytes_slow": 6626
+ },
+ "xiexie": {
+  "src": "jqx-video-5/audio/zh_takes/xiexie_5.mp3",
+  "trim": [
+   0.185,
+   0.835
+  ],
+  "note": "Sulafat · jqx-video-5 谢谢 xiè xie",
+  "dur": 0.65,
+  "slow_dur": 0.853,
+  "f0": "284->153 mn 150 mx 286",
+  "bytes": 8507,
+  "bytes_slow": 11015
+ },
+ "jie": {
+  "src": "chinese-pronunciation-quiz/takes/jie3/jie3_p5.mp3",
+  "trim": [
+   0.0,
+   0.57
+  ],
+  "note": "Sulafat NEW 姐 jiě (216→144→302 Hz)",
+  "dur": 0.57,
+  "slow_dur": 0.751,
+  "f0": "218->298 mn 150 mx 336",
+  "bytes": 7567,
+  "bytes_slow": 9761
+ },
+ "jin": {
+  "src": "chinese-pronunciation-quiz/takes/jin1/jin1_p1.mp3",
+  "trim": [
+   0.0,
+   0.68
+  ],
+  "note": "Sulafat NEW 今 jīn (228→229 Hz flat)",
+  "dur": 0.68,
+  "slow_dur": 0.891,
+  "f0": "219->230 mn 218 mx 232",
+  "bytes": 9134,
+  "bytes_slow": 11642
+ },
+ "qin": {
+  "src": "chinese-pronunciation-quiz/takes/qin1/qin1_4.mp3",
+  "trim": [
+   0.109,
+   0.955
+  ],
+  "note": "Sulafat NEW 亲 qīn (253→249 Hz flat, ASR 親)",
+  "dur": 0.846,
+  "slow_dur": 1.107,
+  "f0": "246->245 mn 244 mx 259",
+  "bytes": 11015,
+  "bytes_slow": 14150
+ },
+ "xin1": {
+  "src": "chinese-pronunciation-quiz/takes/xin1/xin1_6.mp3",
+  "trim": [
+   0.0,
+   0.543
+  ],
+  "note": "Sulafat NEW 新 xīn (251→257 Hz flat)",
+  "dur": 0.543,
+  "slow_dur": 0.71,
+  "f0": "253->257 mn 244 mx 258",
+  "bytes": 7253,
+  "bytes_slow": 9448
+ },
+ "xiao": {
+  "src": "chinese-pronunciation-quiz/takes/xiao3/xiao3_1.mp3",
+  "trim": [
+   0.0,
+   0.866
+  ],
+  "note": "Sulafat NEW 小 xiǎo (180→157→254 Hz)",
+  "dur": 0.866,
+  "slow_dur": 1.141,
+  "f0": "201->249 mn 156 mx 254",
+  "bytes": 11328,
+  "bytes_slow": 14463
+ },
+ "qian": {
+  "src": "chinese-pronunciation-quiz/takes/qian2/qian2_5.mp3",
+  "trim": [
+   0.023,
+   0.665
+  ],
+  "note": "Sulafat NEW 钱 qián (207→171→261 Hz rise)",
+  "dur": 0.642,
+  "slow_dur": 0.832,
+  "f0": "217->262 mn 170 mx 262",
+  "bytes": 8507,
+  "bytes_slow": 10702
+ },
+ "wen": {
+  "src": "nasal-video-6/audio/zh_takes/wen_4.mp3",
+  "trim": [
+   0.0,
+   0.332
+  ],
+  "note": "Sulafat · nasal-video-6 问 wèn -n",
+  "dur": 0.332,
+  "slow_dur": 0.435,
+  "f0": "242->176 mn 164 mx 267",
+  "bytes": 4746,
+  "bytes_slow": 5999
+ },
+ "wang": {
+  "src": "nasal-video-6/audio/zh_takes/wangB_4.mp3",
+  "trim": [
+   0.0,
+   0.46
+  ],
+  "note": "Sulafat · nasal-video-6 忘 wàng -ng",
+  "dur": 0.46,
+  "slow_dur": 0.599,
+  "f0": "247->118 mn 115 mx 287",
+  "bytes": 6313,
+  "bytes_slow": 7880
+ },
+ "xin": {
+  "src": "nasal-video-6/audio/zh_takes/xinC_7.mp3",
+  "trim": [
+   0.0,
+   0.452
+  ],
+  "note": "Sulafat · nasal-video-6 心 xīn -n",
+  "dur": 0.452,
+  "slow_dur": 0.592,
+  "f0": "262->267 mn 261 mx 276",
+  "bytes": 6313,
+  "bytes_slow": 7880
+ },
+ "xing": {
+  "src": "nasal-video-6/audio/zh_takes/xing_2.mp3",
+  "trim": [
+   0.0,
+   0.462
+  ],
+  "note": "Sulafat · nasal-video-6 星 xīng -ng",
+  "dur": 0.462,
+  "slow_dur": 0.608,
+  "f0": "242->231 mn 225 mx 247",
+  "bytes": 6313,
+  "bytes_slow": 8194
+ },
+ "chuan": {
+  "src": "chinese-pronunciation-quiz/takes/chuan2/chuan2_5.mp3",
+  "trim": [
+   0.0,
+   0.606
+  ],
+  "note": "Sulafat NEW 船 chuán (191→163→276 Hz, coda F2~1950 -n)",
+  "dur": 0.606,
+  "slow_dur": 0.785,
+  "f0": "200->267 mn 163 mx 276",
+  "bytes": 8194,
+  "bytes_slow": 10388
+ },
+ "chuang": {
+  "src": "chinese-pronunciation-quiz/takes/chuang2/chuang2_5.mp3",
+  "trim": [
+   0.0,
+   0.66
+  ],
+  "note": "Sulafat NEW 床 chuáng (181→156→314 Hz, coda F2~1350 -ng)",
+  "dur": 0.66,
+  "slow_dur": 0.871,
+  "f0": "196->308 mn 154 mx 314",
+  "bytes": 8821,
+  "bytes_slow": 11328
+ },
+ "fen": {
+  "src": "chinese-pronunciation-quiz/takes/fen1/fen1_7.mp3",
+  "trim": [
+   0.011,
+   0.43
+  ],
+  "note": "Sulafat NEW 分 fēn (215→220 Hz flat, coda F2~1900 -n)",
+  "dur": 0.419,
+  "slow_dur": 0.544,
+  "f0": "219->222 mn 208 mx 224",
+  "bytes": 5999,
+  "bytes_slow": 7253
+ },
+ "feng": {
+  "src": "chinese-pronunciation-quiz/takes/feng1/feng1_6.mp3",
+  "trim": [
+   0.0,
+   0.52
+  ],
+  "note": "Sulafat NEW 风 fēng (254→262 Hz flat, coda F2~1020 -ng)",
+  "dur": 0.52,
+  "slow_dur": 0.673,
+  "f0": "259->259 mn 249 mx 268",
+  "bytes": 6940,
+  "bytes_slow": 8821
+ }
+}

@@ -1,0 +1,65 @@
+발음·성조 듣기 퀴즈 — 오디오 클립 검증 (최종 배포본 audio/*.mp3)
+==============================================================================
+모든 클립: 원어민 Sulafat(mandarin, female) 음성. 내레이션/선생님 음성 없음.
+각 클립: 존재·디코드·길이·피크/RMS·F0(자동상관)·ASR(faster-whisper small) 확인
+ASR은 낱개 음절 인식이라 동음/유사음(坡→破 등)으로 나오는 경우가 있음.
+
+id           dur   slow  bytes            trim  ASR        기대    음성 출처
+--------------------------------------------------------------------------------------------------------------
+sleep      0.580  0.759   7880     [0.0, 0.58]  睡觉。        睡觉    reuse Sulafat · tone-video-1 睡觉 shuìjiào 4+4
+dumpling   0.730  0.955   9448    [0.03, 0.76]  睡觉         水饺    reuse Sulafat · tone-video-1 水饺 shuǐjiǎo 2+3
+buy        0.560  0.733   7567     [0.0, 0.56]  by 麥克風     买     reuse Sulafat · buy-sell-quiz-2 买 mǎi 3성
+sell       0.600  0.783   7880      [0.0, 0.6]  my         卖     reuse Sulafat · buy-sell-quiz-2 卖 mài 4성
+wantbuy    1.125  1.478  14463   [0.015, 1.14]  我想买。       我想买   reuse Sulafat · buy-sell-quiz-2 我想买 wǒ xiǎng mǎi
+issell     1.405  1.863  17598    [0.0, 1.405]  这个,卖马。     这个卖吗  reuse Sulafat · buy-sell-quiz-2 这个卖吗 zhège mài ma
+mom        0.581  0.756   7880  [0.007, 0.588]  嘛          妈     NEW   Sulafat NEW 妈 mā (250→236 Hz flat)
+horse      0.640  0.836   8507     [0.0, 0.64]  马          马     NEW   Sulafat NEW 马 mǎ (200→150→258 Hz dip-rise)
+bo         0.593  0.767   7880    [0.0, 0.593]  波          波     reuse Sulafat · asp-video 波 bō 무기음
+po         0.716  0.942   9448  [0.156, 0.872]  破          坡     reuse Sulafat · asp-video 坡 pō 유기음
+da         0.550  0.716   7567     [0.0, 0.55]  答          搭     reuse Sulafat · asp-video 搭 dā 무기음
+ta         0.510  0.659   6940     [0.0, 0.51]  他          他     reuse Sulafat · asp-video 他 tā 유기음
+ge         0.410  0.530   5686     [0.0, 0.41]  Go         哥     reuse Sulafat · asp-video 哥 gē 무기음
+ke         0.544  0.703   7253  [0.081, 0.625]  可          科     reuse Sulafat · asp-video 科 kē 유기음
+baba       0.492  0.646   6626    [0.0, 0.492]  爸爸         爸爸    reuse Sulafat · asp-video 爸爸 bàba 무기음
+pa         0.380  0.486   5373     [0.0, 0.38]  怕          怕     reuse Sulafat · asp-video 怕 pà 유기음
+zhi        0.360  0.461   5059     [0.2, 0.56]  G          知     reuse Sulafat · retro-video-2 知 zhī
+zi         0.470  0.609   6313     [0.0, 0.47]  四          资     reuse Sulafat · retro-video-2 资 zī
+chi        0.530  0.696   7253     [0.07, 0.6]  吃          吃     reuse Sulafat · retro-video-2 吃 chī
+ci         0.490  0.645   6626     [0.2, 0.69]  C          雌     reuse Sulafat · retro-video-2 雌 cí (pinyin-text take)
+shi1       0.560  0.733   7567     [0.0, 0.56]  是!         诗     reuse Sulafat · retro-video-2 诗 shī
+si1        0.530  0.690   7253     [0.07, 0.6]  是          思     reuse Sulafat · retro-video-2 思 sī
+shi2       0.570  0.745   7567     [0.0, 0.57]  时          十     reuse Sulafat · retro-video-2 十 shí
+si4        0.480  0.620   6626    [0.13, 0.61]  4          四     reuse Sulafat · retro-video-2 四 sì
+shisi      0.910  1.191  11642     [0.0, 0.91]  十四         十四    reuse Sulafat · retro-video-2 十四 shí sì
+sishi      0.850  1.115  11015     [0.0, 0.85]  40         四十    reuse Sulafat · retro-video-2 四十 sì shí
+lu         0.355  0.465   5059   [0.23, 0.585]  呦          路     reuse Sulafat · u-umlaut-video-3 路 lù [u]
+lv         0.430  0.554   5999     [0.0, 0.43]  鱸          绿     reuse Sulafat · u-umlaut-video-3 绿 lǜ [y]
+wu         0.525  0.689   7253    [0.0, 0.525]  呦          乌     reuse Sulafat · u-umlaut-video-3 乌 wū [u]
+yu         0.455  0.593   6313    [0.0, 0.455]  咦?         鱼     reuse Sulafat · u-umlaut-video-3 鱼 yú [y]
+bu         0.450  0.579   6313  [0.205, 0.655]  不          不     reuse Sulafat · u-umlaut-video-3 不 bù [u]
+qu         0.480  0.617   6626  [0.065, 0.545]  去          去     reuse Sulafat · u-umlaut-video-3 去 qù [y]
+wu3        0.591  0.787   7880  [0.117, 0.708]  五          五     NEW   Sulafat NEW 五 wǔ [u] (204→156→268 Hz)
+yu3        0.700  0.913   9134      [0.0, 0.7]  雨          雨     NEW   Sulafat NEW 雨 yǔ [y] (195→133→207 Hz, F2~2200, ASR 雨)
+ji         0.615  0.808   8194    [0.0, 0.615]  字          鸡     reuse Sulafat · jqx-video-5 鸡 jī
+qi         0.640  0.839   8507     [0.0, 0.64]  7.         七     reuse Sulafat · jqx-video-5 七 qī
+xi         0.650  0.844   8507     [0.0, 0.65]  C          西     reuse Sulafat · jqx-video-5 西 xī
+jia        0.365  0.471   5059    [0.0, 0.365]  家          家     reuse Sulafat · jqx-video-5 家 jiā
+xiexie     0.650  0.853   8507  [0.185, 0.835]  谢谢。        谢谢    reuse Sulafat · jqx-video-5 谢谢 xiè xie
+jie        0.570  0.751   7567     [0.0, 0.57]  解          姐     NEW   Sulafat NEW 姐 jiě (216→144→302 Hz)
+jin        0.680  0.891   9134     [0.0, 0.68]  金          今     NEW   Sulafat NEW 今 jīn (228→229 Hz flat)
+qin        0.846  1.107  11015  [0.109, 0.955]  親          亲     NEW   Sulafat NEW 亲 qīn (253→249 Hz flat, ASR 親)
+xin1       0.543  0.710   7253    [0.0, 0.543]  心          新     NEW   Sulafat NEW 新 xīn (251→257 Hz flat)
+xiao       0.866  1.141  11328    [0.0, 0.866]  小          小     NEW   Sulafat NEW 小 xiǎo (180→157→254 Hz)
+qian       0.642  0.832   8507  [0.023, 0.665]  钱          钱     NEW   Sulafat NEW 钱 qián (207→171→261 Hz rise)
+wen        0.332  0.435   4746    [0.0, 0.332]  喂          问     reuse Sulafat · nasal-video-6 问 wèn -n
+wang       0.460  0.599   6313     [0.0, 0.46]  忘          忘     reuse Sulafat · nasal-video-6 忘 wàng -ng
+xin        0.452  0.592   6313    [0.0, 0.452]  新          心     reuse Sulafat · nasal-video-6 心 xīn -n
+xing       0.462  0.608   6313    [0.0, 0.462]  行          星     reuse Sulafat · nasal-video-6 星 xīng -ng
+chuan      0.606  0.785   8194    [0.0, 0.606]  船          船     NEW   Sulafat NEW 船 chuán (191→163→276 Hz, coda F2~1950 -n)
+chuang     0.660  0.871   8821     [0.0, 0.66]  床          床     NEW   Sulafat NEW 床 chuáng (181→156→314 Hz, coda F2~1350 -ng)
+fen        0.419  0.544   5999   [0.011, 0.43]  分          分     NEW   Sulafat NEW 分 fēn (215→220 Hz flat, coda F2~1900 -n)
+feng       0.520  0.673   6940     [0.0, 0.52]  蜂          风     NEW   Sulafat NEW 风 fēng (254→262 Hz flat, coda F2~1020 -ng)
+
+모든 53클립(+slow 53) 존재·디코드·길이·레벨 검증 통과, 0.75× 길이비 1.333±0.06 확인
+신규 14클립(takes/에서 선택): mom,horse,wu3,yu3,jie,jin,qin,xin1,xiao,qian,chuan,chuang,fen,feng
+재사용 39클립: tone-video-1(2), buy-sell-quiz-2(4), asp-video(8), retro-video-2(10), u-umlaut-video-3(6), jqx-video-5(5), nasal-video-6(4)
