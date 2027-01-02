@@ -177,6 +177,11 @@ button:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
 
 /* ===== 성조 리듬 챌린지 ===== */
 .tone-body{display:grid;grid-template-columns:1.04fr .96fr;gap:12px;margin-top:8px;flex:1;min-height:0;align-items:stretch}
+.tone-body.idle{grid-template-columns:1fr}
+.tone-body.idle .side-panel{display:none}
+.tone-body.idle .tone-hz{font-size:clamp(104px,12.2vw,168px);gap:18px}
+.tone-body.idle .tone-hz .sylhz{padding:2px 14px 8px}
+.tone-body.idle .tone-mean{font-size:clamp(28px,3vw,40px)}
 .tone-card{position:relative;background:var(--paper-2);border:2px solid var(--line);border-radius:24px 22px 25px 23px / 23px 25px 22px 24px;padding:10px 16px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;overflow:visible;transition:border-color .15s,background .15s}
 .tone-card.ok{border-color:var(--sage);background:linear-gradient(0deg,rgba(231,240,233,.72),rgba(231,240,233,.72)),var(--paper-2);animation:cardPop .3s ease}
 .tone-card.no{border-color:var(--terra-line)}
@@ -195,14 +200,6 @@ button:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
 @keyframes spark{0%{opacity:0;transform:translate(0,0) scale(.5)}18%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.3) rotate(16deg)}}
 
 .side-panel{position:relative;background:#FFFDF8;border:1.5px solid var(--line);border-radius:24px 22px 25px 23px / 23px 25px 22px 24px;padding:14px 18px;display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:0;overflow:hidden}
-.legend{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.lg{display:flex;align-items:center;justify-content:center;gap:14px;border-radius:16px;padding:14px 10px;border:1.5px solid;min-width:0}
-.lg b{font-size:24px;font-weight:900;white-space:nowrap;line-height:1}
-.lg span{font-size:36px;font-weight:900;line-height:1;white-space:nowrap}
-.lg.l1{background:#FBEDEA;border-color:#EBC3BE;color:var(--t1)}
-.lg.l2{background:#FBF2DE;border-color:#E6CFA0;color:var(--t2)}
-.lg.l3{background:#E7F0E9;border-color:#B9D2C1;color:var(--t3)}
-.lg.l4{background:#E6EDF5;border-color:#C9D8E8;color:var(--t4)}
 .fb-box{display:flex;flex-direction:column;gap:4px;animation:fbIn .22s ease}
 @keyframes fbIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .fb-title{display:flex;align-items:center;gap:10px;font-size:clamp(26px,2.6vw,34px);font-weight:900;letter-spacing:-.02em;line-height:1.2}
@@ -313,6 +310,8 @@ button:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
   .mc-title{font-size:24px}
   .speed-row{margin-top:16px}
   .tone-body{grid-template-columns:1fr;flex:none}
+  .tone-body.idle .tone-hz{font-size:clamp(78px,9.6vw,140px);gap:8px}
+  .tone-body.idle .tone-mean{font-size:clamp(24px,2.5vw,34px)}
   .side-panel{min-height:104px}
   .relay-body{grid-template-columns:1fr;flex:none}
   .relay-side{flex-direction:row;gap:8px}
@@ -461,7 +460,7 @@ button:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
           </div>
         </div>
       </div>
-      <div class="tone-body">
+      <div class="tone-body idle" id="tone-body">
         <div class="tone-card" id="tone-card">
           <div class="tone-card-top">
             <span class="unit-badge" id="tone-unit">1과</span>
@@ -470,12 +469,6 @@ button:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
           <div class="tone-mean" id="tone-mean"></div>
         </div>
         <div class="side-panel" id="tone-side">
-          <div class="legend" id="tone-legend">
-            <div class="lg l1"><b>1</b><span>—</span></div>
-            <div class="lg l2"><b>2</b><span>/</span></div>
-            <div class="lg l3"><b>3</b><span>∨</span></div>
-            <div class="lg l4"><b>4</b><span>↘</span></div>
-          </div>
           <div class="fb-box" id="tone-fb" hidden></div>
         </div>
       </div>
@@ -1010,7 +1003,7 @@ button:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
     card.classList.remove('ok', 'no', 'shake');
     document.querySelectorAll('#tone-pad .tone-btn').forEach(function(b){ b.disabled = false; b.classList.remove('correct', 'wrong'); });
     $('tone-fb').hidden = true;
-    $('tone-legend').hidden = false;
+    $('tone-body').classList.add('idle');
     $('btn-tone-next').hidden = true;
     updateToneTimer();
   }
@@ -1054,7 +1047,7 @@ button:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
   }
   function showToneFeedback(it, ok, picked, correct){
     var fb = $('tone-fb');
-    $('tone-legend').hidden = true;
+    $('tone-body').classList.remove('idle');
     fb.hidden = false;
     fb.className = 'fb-box ' + (ok ? 'ok' : 'no');
     var title = ok ? '정답! +1' : ('아쉽! 정답 ' + correct + '성');
